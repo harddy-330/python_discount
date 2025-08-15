@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Enhanced Form Showcase</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 20px;
+      background-color: #f4f4f4;
+      color: #333;
+    }
+    header, section, footer {
+      margin-bottom: 40px;
+    }
+    h1, h2 {
+      color: #005a9c;
+    }
+    ul {
+      list-style-type: disc;
+      padding-left: 20px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 10px;
+    }
+    th, td {
+      border: 1px solid #ccc;
+      padding: 10px;
+      text-align: left;
+    }
+    fieldset {
+      border: 1px solid #ccc;
+      padding: 20px;
+      margin-bottom: 20px;
+    }
+    legend {
+      font-weight: bold;
+      color: #005a9c;
+    }
+    label {
+      display: block;
+      margin-top: 10px;
+    }
+    input, select, textarea {
+      width: 100%;
+      padding: 8px;
+      margin-top: 4px;
+      box-sizing: border-box;
+    }
+    input[type="submit"], input[type="reset"] {
+      width: auto;
+      margin-top: 20px;
+      padding: 10px 20px;
+      background-color: #005a9c;
+      color: white;
+      border: none;
+      cursor: pointer;
+    }
+    input[type="submit"]:hover, input[type="reset"]:hover {
+      background-color: #003d6b;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Enhanced Web Page with HTML5 Form</h1>
+    <p>This page demonstrates structured content using lists, tables, media, and a fully accessible HTML5 form.</p>
+  </header>
+
+  <section>
+    <h2>Features List</h2>
+    <ul>
+      <li>Semantic HTML5 layout</li>
+      <li>Accessible form with validation</li>
+      <li>Embedded media content</li>
+      <li>Responsive design</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Comparison Table</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Feature</th>
+          <th>Supported</th>
+          <th>Accessibility Level</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>HTML5 Form Validation</td>
+          <td>Yes</td>
+          <td>High</td>
+        </tr>
+        <tr>
+          <td>Semantic Tags</td>
+          <td>Yes</td>
+          <td>High</td>
+        </tr>
+        <tr>
+          <td>Media Embedding</td>
+          <td>Yes</td>
+          <td>Medium</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section>
+    <h2>Embedded Media</h2>
+    <p>Watch this sample video showcasing HTML5 media capabilities:</p>
+    <video controls width="100%">
+      <source src="sample.mp4" type="video/mp4" />
+      Your browser does not support the video tag.
+    </video>
+  </section>
+
+  <section>
+    <h2>Registration Form</h2>
+    <form action="/submit" method="post" autocomplete="on">
+      <fieldset>
+        <legend>Personal Information</legend>
+
+        <label for="name">Full Name:</label>
+        <input type="text" id="name" name="name" placeholder="Jane Doe" required minlength="3" />
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" placeholder="jane@example.com" required />
+
+        <label for="phone">Phone Number:</label>
+        <input type="tel" id="phone" name="phone" placeholder="0712345678" pattern="[0-9]{10}" required />
+
+        <label for="dob">Date of Birth:</label>
+        <input type="date" id="dob" name="dob" required />
+      </fieldset>
+
+      <fieldset>
+        <legend>Account Details</legend>
+
+        <label for="username">Username:</label>
+        <input type="text" id="username" name="username" required minlength="5" maxlength="30" />
+
+    <label for="password">Password:</label>
+<input
+  type="password"
+  id="password"
+  name="password"
+  required
+  minlength="8"
+  pattern="(?=.*[a-z])(?=.*[A-Z])(?=.*[\W_]).{8,}"
+  title="Password must be at least 8 characters long and include uppercase, lowercase, and a special character."
+/>
+
+<label for="confirm">Confirm Password:</label>
+<input
+  type="password"
+  id="confirm"
+  name="confirm"
+  required
+  minlength="8"
+  pattern="(?=.*[a-z])(?=.*[A-Z])(?=.*[\W_]).{8,}"
+  title="Please re-enter the same password with uppercase, lowercase, and a special character."
+/>
+      </fieldset>
+
+      <fieldset>
+        <legend>Preferences</legend>
+
+        <label for="country">Country:</label>
+        <select id="country" name="country" required>
+          <option value="">--Select--</option>
+          <option value="kenya">Kenya</option>
+          <option value="london">london</option>
+          <option value="somalia">somalia</option>
+        </select>
+
+        <label for="bio">Short Bio:</label>
+        <textarea id="bio" name="bio" rows="4" placeholder="Tell us about yourself..."></textarea>
+
+        <label for="newsletter">Subscribe to newsletter:</label>
+        <input type="checkbox" id="newsletter" name="newsletter" />
+      </fieldset>
+
+      <fieldset>
+        <legend>Confirmation</legend>
+
+        <label>
+          <input type="checkbox" name="terms" required />
+          I agree to the terms and conditions
+        </label>
+
+        <label for="referral">Referral Code:</label>
+        <input type="text" id="referral" name="referral" value="AUTO123" readonly />
+
+        <input type="submit" value="Submit" />
+        <input type="reset" value="Reset" />
+      </fieldset>
+    </form>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Enhanced Web Page. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
